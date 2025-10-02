@@ -1,3 +1,4 @@
 hello guys 
 i'm learning first git
 this is our first lecture
+new line
